@@ -23,7 +23,7 @@ Collegatevi alla stessa rete Wi-Fi o all'hotspot di uno di voi, tutti con la ste
 
 ## Crediti
 
-Suoni: Kenney (kenney.nl) e nostri. Una parte dei disegni è fatta con strumenti di generazione di immagini e poi ritoccata da noi.
+Suoni: Kenney (kenney.nl) e nostri. Una parte dei disegni è fatta con strumenti di generazione di immagini e poi ritoccata da noi. Caratteri: Almendra e Alegreya Sans, con licenza SIL Open Font License (cartella `caratteri`).
 
 ---
 
