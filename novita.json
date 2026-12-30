@@ -1,6 +1,44 @@
 {
- "versione": "0.30.0",
+ "versione": "0.31.0",
  "storia": [
+  {
+   "v": "0.31.0",
+   "data": "30.12.2026",
+   "it": [
+    "Aggiornate tutti: chi ha la 0.30.0 non può giocare insieme a chi ha la 0.31.0",
+    "Nelle Terre Gelate si incontra il Lupo: se lo batti scegli tu se liberarlo o spezzarlo",
+    "Il villaggio cresce con te: case, famiglie, feste e una custode che ti parla",
+    "Se hai già giocato il Lupo resta tuo. Chi comincia adesso lo sblocca liberandolo, o dalle Impostazioni",
+    "Il Bosco Antico è nuovo: la luce cambia con le ore, ci sono le ombre e gli alberi sono diversi",
+    "Eroi e capi si girano: nelle schede trascinali e li vedi di lato e di schiena",
+    "Grifone, Regina, Faraone e Re del vulcano hanno un'arena loro: ti ripari dietro alle strutture, finché reggono",
+    "In combattimento i colpi si legano in catena e puoi colpire uscendo dalla schivata",
+    "La mappa si dipinge mentre esplori. Rimetti il segnalino: quello vecchio non resta",
+    "Pagina Mosse nuova: trascini le mosse sulle caselle. L'equipaggiamento si cambia in due tocchi",
+    "Scacchi: sei set pronti, ognuno con la sua posizione di partenza e un consiglio",
+    "Sfida dei maghi: tocca un tratto o un personaggio e l'aiuto si apre senza fermarti",
+    "Ai livelli alti cadi meno contro Grifone e Re del vulcano, e le pozioni curano di più",
+    "Quando dormi, i sogni non si bloccano più a metà",
+    "Ancora poco provata su telefoni veri: se qualcosa non va, diteci cosa stavate facendo"
+   ],
+   "en": [
+    "Everyone must update: 0.30.0 and 0.31.0 cannot play together",
+    "Meet the Wolf in the Frozen Lands: beat him, then choose to free him or break him",
+    "The village grows with you: houses, families, feasts and a keeper who talks to you",
+    "If you already played, the Wolf stays yours. New players unlock him by freeing him, or in Settings",
+    "The Ancient Forest is new: light shifts with the hours, there are shadows and trees differ",
+    "Heroes and bosses turn around: drag them on their pages to see their side and back",
+    "Griffin, Queen, Pharaoh and Volcano King have arenas of their own: hide behind the structures while they last",
+    "In combat your hits chain together, and you can strike out of a dodge",
+    "The map paints itself as you explore. Place your marker again: the old one is gone",
+    "New Moves page: drag moves onto slots. Change your equipment in two taps",
+    "Chess: six ready sets, each with its own starting position and a tip",
+    "Mage Challenge: tap a trait or a character and help opens without stopping you",
+    "At high levels you fall less to Griffin and Volcano King, and potions heal more",
+    "When you sleep, dreams no longer freeze halfway",
+    "Not tested much on real phones yet: if something goes wrong, tell us what you were doing"
+   ]
+  },
   {
    "v": "0.30.0",
    "data": "30.12.2026",
