@@ -1,6 +1,42 @@
 {
- "versione": "0.31.0",
+ "versione": "0.32.0",
  "storia": [
+  {
+   "v": "0.32.0",
+   "data": "31.12.2026",
+   "it": [
+    "Versione tutta di grafica. Chi ha la 0.31.0 può ancora giocare con chi ha la 0.32.0",
+    "Acqua, rive, ponti e confini fra le terre sono ridipinti, e le ombre stanno attaccate a terra",
+    "Di notte torce e falò fanno una luce calda",
+    "I mostri hanno passi, colpi e cadute nuovi",
+    "Le mosse hanno icone tutte dello stesso stile, e la schivata una figura che scatta. Nelle Impostazioni scegli se vedere i nomi sui tasti",
+    "Nella pagina Mosse vedi la mossa vera del tuo eroe prima di sceglierla",
+    "Equipaggiamento: l'eroe è grande al centro e le vesti gli stanno addosso",
+    "Se finisci dietro a un altare o a una struttura, quella diventa trasparente e ti vedi",
+    "Gli abitanti del villaggio sono diversi fra loro",
+    "Le arene dei capi hanno pareti e fondali dipinti, e i loro attacchi si leggono meglio",
+    "La mappa dei sotterranei è disegnata su pergamena",
+    "Scacchi: squadre più chiare, e quando un'abilità è pronta le sue caselle si accendono di blu",
+    "Sfida dei maghi: la fine dello scontro si vede tutta, e toccando un personaggio leggi che cosa fanno i suoi oggetti",
+    "Ancora poco provata su telefoni veri: se qualcosa non va, diteci cosa stavate facendo"
+   ],
+   "en": [
+    "This version is all about graphics. 0.31.0 and 0.32.0 can still play together",
+    "Water, shores, bridges and borders between lands are repainted, and shadows stay on the ground",
+    "At night, torches and campfires give a warm light",
+    "Monsters have new steps, attacks and falls",
+    "Moves have icons in one style, and dodge has a dashing figure. In Settings you choose whether to show button names",
+    "On the Moves page you see your hero's real move before you pick it",
+    "Equipment: your hero stands large in the middle and wears the gear",
+    "If you end up behind an altar or a structure, it turns transparent so you can see yourself",
+    "Villagers now look different from each other",
+    "Boss arenas have painted walls and backdrops, and boss attacks are easier to read",
+    "The dungeon map is drawn on parchment",
+    "Chess: clearer teams, and when an ability is ready its squares light up in blue",
+    "Mage Challenge: you see the whole end of a fight, and tapping a character tells you what its items do",
+    "Not tested much on real phones yet: if something goes wrong, tell us what you were doing"
+   ]
+  },
   {
    "v": "0.31.0",
    "data": "30.12.2026",
