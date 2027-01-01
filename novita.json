@@ -1,6 +1,52 @@
 {
- "versione": "0.32.0",
+ "versione": "0.33.0",
  "storia": [
+  {
+   "v": "0.33.0",
+   "data": "01.01.2027",
+   "it": [
+    "Capi e villaggio. Chi ha la 0.32.0 può ancora giocare con chi ha la 0.33.0",
+    "Ancora poco provata su telefoni veri: se qualcosa non va, diteci cosa stavate facendo",
+    "Il villaggio è sicuro: i mostri non ci nascono e non ci entrano più, nemmeno di notte",
+    "Restano gli assedi: li chiami tu, e i nemici arrivano da fuori",
+    "Nella pagina Mosse c'è la casella Eroe: ci metti la forza di un capo, una alla volta. Si cambia lontano dai nemici",
+    "Se liberi un capo, lo chiami mentre combatti: resta 22 secondi, poi riposa 2 minuti",
+    "I capi amici ti aiutano, ma non vincono più da soli",
+    "Se spezzi un capo, ognuno ti dà un potere diverso",
+    "I capi che avevi già liberato o spezzato restano tuoi",
+    "Contro tanti nemici si capisce di più: si mettono attorno a te e attaccano a turno",
+    "I colpi dei capi sono ridisegnati: si vede meglio dove cadono",
+    "Nelle Impostazioni e in Pausa regoli la luminosità della notte",
+    "La barretta della carica compare solo quando è piena; i segni speciali di ogni eroe restano sempre in vista",
+    "I mostri hanno pose e movimenti nuovi",
+    "L'altare spento si riconosce anche di notte, e quando lo accendi parte un'onda di luce",
+    "Potere del Grifone: schivi, e una raffica spinge via i nemici",
+    "Potere della Regina dei ghiacci: ti colpiscono, e un guscio di ghiaccio para il colpo e gela chi è vicino",
+    "Potere del Faraone: chi abbatti si rialza come ombra di sabbia e combatte per te",
+    "Potere del Re del vulcano: ogni quinto colpo lascia lava a terra"
+   ],
+   "en": [
+    "Bosses and village. 0.32.0 and 0.33.0 can still play together",
+    "Not tested much on real phones yet: if something goes wrong, tell us what you were doing",
+    "The village is safe: monsters no longer appear there or walk in, not even at night",
+    "Sieges remain: you call them, and enemies come from outside",
+    "The Moves page has a new Hero slot: it holds one boss's strength at a time. Change it away from enemies",
+    "If you free a boss, you can call it in battle: it stays 22 seconds, then rests for 2 minutes",
+    "Boss friends help you, but they no longer win fights on their own",
+    "If you break a boss, each one gives you a different power",
+    "Bosses you had already freed or broken are still yours",
+    "Fights against many enemies are clearer: they spread around you and take turns attacking",
+    "Boss attacks are redrawn, so you can see better where they land",
+    "In Settings and in the Pause menu you can adjust how bright the night is",
+    "The charge bar appears only when it is full; each hero's special signs always stay visible",
+    "Monsters have new poses and movements",
+    "You can spot the unlit altar at night too, and lighting it sends out a wave of light",
+    "Griffin's power: you dodge, and a gust pushes enemies away",
+    "Ice Queen's power: you get hit, and a shell of ice blocks the blow and freezes enemies nearby",
+    "Pharaoh's power: enemies you defeat rise as shades of sand and fight for you",
+    "Volcano King's power: every fifth hit leaves lava on the ground"
+   ]
+  },
   {
    "v": "0.32.0",
    "data": "31.12.2026",
