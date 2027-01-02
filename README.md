@@ -6,8 +6,13 @@ Un gioco fantasy a inchiostro e acquerello per Android e Windows: sopravvivenza 
 
 | Dispositivo | File |
 |---|---|
-| Android | [UltimaRuna.apk](https://github.com/LastRunes/ultima-runa/releases/latest/download/UltimaRuna.apk) |
-| Windows | [UltimaRuna_PC.exe](https://github.com/LastRunes/ultima-runa/releases/latest/download/UltimaRuna_PC.exe) |
+| Android | [UltimaRuna.apk](https://github.com/LastRunes/ultima-runa/releases/latest/download/UltimaRuna.apk) (385 MB) |
+| Windows | [UltimaRuna_PC.exe](https://github.com/LastRunes/ultima-runa/releases/latest/download/UltimaRuna_PC.exe) (463 MB) |
+
+Versione 0.34.0, 2 gennaio 2027. Codici SHA-256:
+
+- UltimaRuna.apk: `7775d8f201291ae2188bc12e1468d7b8aeeaaebc0c8a126f7248a9f307633b19`
+- UltimaRuna_PC.exe: `f718bae4b6048c695812edeca724f0ef87de1d7e9733ec3096ff2da7f43e50cd`
 
 [Tutte le versioni e le novità](https://github.com/LastRunes/ultima-runa/releases)
 

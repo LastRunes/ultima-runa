@@ -1,6 +1,32 @@
 {
- "versione": "0.33.0",
+ "versione": "0.34.0",
  "storia": [
+  {
+   "v": "0.34.0",
+   "data": "02.01.2027",
+   "it": [
+    "Disegni nuovi in tutto il mondo. Chi ha la 0.33.0 può ancora giocare con chi ha la 0.34.0",
+    "Alberi, rocce, minerali e cespugli ridisegnati, diversi da una terra all'altra",
+    "Sei case nuove nel villaggio: di notte si accendono finestre e lanterne",
+    "La bacheca, la panca e il banco delle erbe arredano il villaggio",
+    "Icone nuove per materiali, cuori dei capi e armature: un segno dice di che terra è il pezzo",
+    "Icona nuova: arriva a chi installa il file intero. Se aggiorni dal gioco tieni la vecchia, e non serve altro",
+    "Nei sotterranei fiamme che si muovono, anfore e colonne cadute",
+    "Aggiornamento piccolo: le tue partite restano come le hai lasciate",
+    "Ancora poco provata su telefoni veri: se qualcosa non va, diteci cosa stavate facendo"
+   ],
+   "en": [
+    "New art all over the world. 0.33.0 and 0.34.0 can still play together",
+    "Trees, rocks, ores and bushes redrawn, different from land to land",
+    "Six new houses in the village: windows and lanterns light up at night",
+    "A notice board, a bench and a herb table furnish the village",
+    "New icons for materials, boss hearts and armor: a mark shows which land a piece is from",
+    "New icon: you get it if you install the full file. If you update from the game you keep the old one, and that is fine",
+    "Underground: moving flames, urns and fallen columns",
+    "Small update: your saved games stay just as you left them",
+    "Not tested much on real phones yet: if something goes wrong, tell us what you were doing"
+   ]
+  },
   {
    "v": "0.33.0",
    "data": "01.01.2027",
